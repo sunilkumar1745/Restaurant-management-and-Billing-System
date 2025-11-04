@@ -3,8 +3,8 @@ def connect_database():
     try:
         conn = mysql.connector.connect(
             host="localhost",
-            user="root",
-            password="root@123",
+            user="Your user name",
+            password="Give Your Password",
             database="RestaurantBillingSystem"
         )
         return conn
