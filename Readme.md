@@ -109,7 +109,7 @@ menu & staff management, discounts, audit logs, and reports — entirely through
 ## 📬 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/varun-sai-kedarisetty-bb86bb23b/" target="_blank">
+  <a href="https://www.linkedin.com/in/sunilkumaryalamanchili/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Visit%20Profile-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
